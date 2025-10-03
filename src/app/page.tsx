@@ -6,7 +6,7 @@ export default function Home() {
       title="Website Under Construction"
       message="We're currently working to improve your experience. Our team is diligently enhancing system performance, updating security features, and implementing new functionality."
       estimatedTime="We'll be back shortly."
-      contactEmail="kmaris@gmail.com"
+      contactEmail="kmaristx@gmail.com"
       additionalInfo={[
         "All your data is safe and secure during this construction window",
         "You will be automatically redirected once the system is back online",
