@@ -24,7 +24,7 @@ import {
  * with clean, minimalist design and informative messaging.
  */
 const MaintenanceLoading: React.FC<MaintenanceLoadingProps> = ({
-  title = "Website Under Construction",
+  title = "Website In Development",
   message = "We're currently updating our systems to serve you better. Our team is implementing important improvements to enhance your experience with our immigration services.",
   estimatedTime = "Expected to be back online shortly",
   contactEmail,

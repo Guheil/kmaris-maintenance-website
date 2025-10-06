@@ -3,7 +3,7 @@ import MaintenanceLoading from '@/components/MaintenanceLoading';
 export default function Home() {
   return (
     <MaintenanceLoading
-      title="Website Under Construction"
+      title="Website in Development"
       message="We're currently working to improve your experience. Our team is diligently enhancing system performance, updating security features, and implementing new functionality."
       estimatedTime="We'll be back shortly."
       contactEmail="kmaristx@gmail.com"
